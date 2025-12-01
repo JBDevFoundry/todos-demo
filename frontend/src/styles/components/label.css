@@ -1,0 +1,12 @@
+/* Label Atom Styles */
+.label {
+    display: block;
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 8px;
+  }
+  
+  .label-required {
+    color: #dc3545;
+  }

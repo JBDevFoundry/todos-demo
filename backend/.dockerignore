@@ -1,0 +1,9 @@
+node_modules
+npm-debug.log
+logs
+.env
+.DS_Store
+coverage
+dist
+Dockerfile
+
